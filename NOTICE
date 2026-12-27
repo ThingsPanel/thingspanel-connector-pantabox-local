@@ -1,0 +1,3 @@
+ThingsPanel PANTABOX Local Connector (TP-819-v2 P037)
+Copyright 2026 ThingsPanel contributors.
+Read-only independent implementation of documented legacy local interface facts; existing authorized reachable legacy devices only. First-party Apache-2.0 grant and third-party scopes are in LICENSE_SCOPE.md and licenses/.

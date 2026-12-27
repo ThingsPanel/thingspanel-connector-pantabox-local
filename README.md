@@ -21,4 +21,7 @@ TP-819-v2 免费独立服务插件，INRO Pantabox 旧版局域网 REST API，�
 
 ## 测试及权利
 go test -race -v ./...，go vet ./...。合成数据和 mock SDK 平台生命周期、实际本地 Mosquitto wire；不是实物。独立 CI 以官方签名 Agent/ThingsPanel v1.4.10 全栈及模拟本地 API 验证，尚待执行结果。源码公开不表示插件、镜像、应用市场正式发布。源证据 docs/source-evidence.json。
-独立实现厂商只读协议，复用 ThingsPanel Kit SDK/P059 第一方生命周期，不使用 evcc 控制代码。SDK 所有者 zjhong 的开放 PR#1 b9d144ebf337200717dd606f10512f69ebc5607b 明确授予包括 v1.1.0/fa39f24 的许可证；精确 LICENSE/LICENSE_SCOPE 和第三方模块、Go LICENSE/PATENTS 在 licenses/。免费策略不等于第一方开源授权，尚未声明本插件第一方许可证。
+独立实现厂商只读协议，复用 ThingsPanel Kit SDK/P059 第一方生命周期，不使用 evcc 控制代码。SDK 所有者 zjhong 的开放 PR#1 b9d144ebf337200717dd606f10512f69ebc5607b 明确授予包括 v1.1.0/fa39f24 的许可证；精确 LICENSE/LICENSE_SCOPE 和第三方模块、Go LICENSE/PATENTS 在 licenses/。第一方免费基础代码经权利人明确授予 Apache-2.0；仅限 ThingsPanel 自有部分，见 [LICENSE_SCOPE.md](LICENSE_SCOPE.md)。
+
+### 许可证及验收记录
+第一方 Apache-2.0 授权见 [LICENSE_SCOPE.md](LICENSE_SCOPE.md)。此前官方 v1.4.10 Linux 合成设备平台验收：[52160261364](https://github.com/ThingsPanel/thingspanel-connector-pantabox-local/actions/runs/52160261364)，源提交 `5ebfb311e944d2ed5b691b535046566e239c2956`；本次授权后镜像和平台需独立复核。物理设备和资源中心批准未完成。
