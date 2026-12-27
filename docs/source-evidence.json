@@ -1,0 +1,29 @@
+{
+  "revision": "458a0261dd771587cf944ce4dc2971eade9f9942",
+  "source_review": [
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/charger/pantabox.go",
+      "sha256": "d8230ef593111469723e3f01edcf6109a2317c9c16288e289fce90a7de18a7bc"
+    },
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/templates/definition/charger/pantabox.yaml",
+      "sha256": "806d0bfb479646adb5d1309df065dbe95e043c6159e0acf9375ad21a952ce6d3"
+    },
+    {
+      "url": "https://github.com/evcc-io/evcc/blob/458a0261dd771587cf944ce4dc2971eade9f9942/LICENSES/exclusions.md",
+      "sha256": "11c44b042f4eef11ec4f47d10e5c17c0dd6f3fd4007e3dde1655104bf845ce59"
+    },
+    {
+      "url": "https://www.pantabox.de/wp-content/uploads/2024/07/Anleitung_EVCC_DE_D10017113.pdf#page=6",
+      "sha256": "7177ab82706892cd94f3fd0c47e67c3cc37f245267724a952fc891e4d7fb9c1e",
+      "verified": "pp6-7 three GET endpoints and lowercase fields; manual requires existing LAN access; no controls used"
+    },
+    {
+      "url": "https://www.pantabox.de/der-pantabox-support-endet/",
+      "sha256": "9720194d30d0e6297efbf86134b03fd099e0ff850304ada80b00d7b1b6fc93af",
+      "verified": "Vendor cloud/app and security updates ended, WLAN access functions may be unavailable; legacy local API reachability not verified"
+    }
+  ],
+  "license": "Pinned EVCC MIT general code, selected Pantabox has no sponsor header. New read-only implementation uses API facts only, no control code.",
+  "identity": "No source serial endpoint; explicit operator key+canonical endpoint, not hardware UID"
+}

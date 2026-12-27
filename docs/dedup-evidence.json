@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-27T19:31:54.375363+00:00",
+  "org": "ThingsPanel",
+  "repo_count": 258,
+  "open_pr_count": 54,
+  "public_market_count": 16,
+  "market_endpoint": "https://r.thingspanel.cn/api/market/templates?page=1&page_size=100",
+  "keywords": "pantabox|panta.box",
+  "matches": [],
+  "exact_repo_lookup": "404",
+  "local_name_matches": [],
+  "reuse_decision": "P001 supports only one endpoint per poll config; single logical charger requires three endpoint GET read aggregation, distinct plugin justified; reuse standard SDK lifecycle"
+}

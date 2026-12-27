@@ -1,0 +1,7 @@
+{
+  "endpoint": "http://192.0.2.10",
+  "device_key": "asset-001",
+  "read_max_current": false,
+  "timeout_seconds": 10,
+  "interval_seconds": 15
+}
